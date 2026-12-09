@@ -21,3 +21,11 @@ Five additional original images extend the same cold studio language: (1) a crop
 ## Production notes
 
 Export WebP for the site; preserve full-resolution originals off-site for future artwork. Check seams, zippers, hands, and logotypes closely before print or commercial use. The images are concept visuals, not photographs of physical inventory.
+
+## Version 2 additions (Whiteout capsule)
+
+Generated as image edits using the live Rebelle imagery as style references, then saved as WebP:
+
+- `whiteout-parka`, `base-layer`, `drift-boot`, `frost-hood`: studio product shots on a pale blue-grey sweep, matching the Shift / 01 product set.
+- `look-subway`, `look-rooftop`, `look-icecave`: campaign looks (underground platform at night, city rooftop at blue hour, glacier ice cave).
+- `detail-frost`: macro of frost on a metallic quilted shell, used in the journal.
